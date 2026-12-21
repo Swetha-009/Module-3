@@ -1,3 +1,4 @@
+# Swetha R (26018147)
 # List Operations in Python: Sum of List Items
 
 ## 🎯 Aim
@@ -9,9 +10,15 @@ To write a Python program that calculates the **sum of all elements** in a list.
 3. Print the result.
 
 ## 🧾 Program
+```
+l=[1,2,3,4,5,6,7,8,9]
+print(sum(l))
+```
 
-Add code here
 
 ## Output
 
+<img width="273" height="92" alt="503004656-94011434-0793-4c5f-9903-80157c6869f2" src="https://github.com/user-attachments/assets/4bd0075f-5b9c-4873-96f5-8aaa43547aae" />
+
 ## Result
+Successfully wrote a Python program that calculates the sum of all elements in a list.
